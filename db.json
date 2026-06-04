@@ -1,0 +1,125 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Areca Palm Plant XL",
+      "price": 1799,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_65df4ea5-2702-4a23-b434-7dad643b4e03.jpg",
+      "description": {
+        "desc1": "Pet Friendly",
+        "desc2": "Air Purifying"
+      }
+    },
+    {
+      "id": "osKYqae4NHY",
+      "title": "Monstera Deliciosa Plant-XL",
+      "price": 2699,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_da069a19-bb37-40a4-b196-7d0610a89582.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "w5dRebb2g7o",
+      "title": "Bird of Paradise Plant-XL",
+      "price": 3149,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_8fa1f060-0b98-4192-90c8-69ccdf41834c.jpg",
+      "description": {
+        "desc1": "Pet Friendly",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "vjmwzvAzMd4",
+      "title": "Monstera Deliciosa Plant",
+      "price": 1259,
+      "image": "https://www.ugaoo.com/cdn/shop/files/2_430a864d-f4ed-46d0-b5e6-ff0d55c422db.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "6AEtkSwj7o4",
+      "title": "Sansevieria Laurentii Plant",
+      "price": 2499,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_31e4f2c7-4002-4cf6-8019-ddfcb6751cfc.jpg",
+      "description": {
+        "desc1": "Vastu Friendly",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "YywAkQVw0-0",
+      "title": "The China Doll Plant-XL",
+      "price": 2249,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_791c18bb-844c-428f-9a0b-a1330e835143.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Pet Friendly"
+      }
+    },
+    {
+      "id": "otVF7D27AiI",
+      "title": "Ficus Lyrata Bambino-XL",
+      "price": 2999,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_d252302c-4021-426c-b212-494e27f3f931.jpg",
+      "description": {
+        "desc1": "Modern Decor",
+        "desc2": "Easy Care"
+      }
+    },
+    {
+      "id": "bZ4bC6ZXfbI",
+      "title": "Thuja Plant-XL",
+      "price": 1999,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_a13c280d-c164-4511-bdc2-1a9a237f01ea.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Air Purifying"
+      }
+    },
+    {
+      "id": "Mb3uc1yW-YQ",
+      "title": "Netted Ficus Tree",
+      "price": 4499,
+      "image": "https://www.ugaoo.com/cdn/shop/products/netted-ficus-tree-32169816686724.jpg",
+      "description": {
+        "desc1": "Air Purifying",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "4VPhAgq9vcM",
+      "title": "Dieffenbachia Cheetah Plant-XL",
+      "price": 2799,
+      "image": "https://www.ugaoo.com/cdn/shop/files/xl_in_round_pot_-035.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "2Wm1nyKJlvs",
+      "title": "Aglaonema Manila Beauty-XL",
+      "price": 2299,
+      "image": "https://www.ugaoo.com/cdn/shop/files/xl_in_round_pot_-031.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Modern Decor"
+      }
+    },
+    {
+      "id": "vYeZz7qEATU",
+      "title": "Sansevieria Zeylancia-XL",
+      "price": 2499,
+      "image": "https://www.ugaoo.com/cdn/shop/files/1_9fe40616-5df7-4df4-88dc-20b10dfe4979.jpg",
+      "description": {
+        "desc1": "Easy Care",
+        "desc2": "Vastu Friendly"
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

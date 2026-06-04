@@ -1,0 +1,70 @@
+.hero-section2 {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+   cursor: pointer;
+}
+
+.bg-image2 {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+
+.overlay-wrapper2 {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 78%;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.slider-track2 {
+  display: flex;
+  transition: transform 0.7s ease-in-out;
+  margin: 0 -8px;
+}
+
+.slide-card2 {
+  flex: 0 0 33.333%;
+  max-width: 33.333%;
+  padding: 0 8px;
+  box-sizing: border-box;
+}
+
+
+.custom-card2 {
+  height: 450px;
+  border-radius: 22px !important;
+  overflow: hidden;
+}
+
+.custom-card2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.nav-btn2 {
+  position: absolute;
+  top: 66%;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  font-size: 14px;
+  z-index: 10;
+}
+
+.prev-btn2 {
+  left: 14px;
+}
+
+.next-btn2 {
+  right: 14px;
+}
